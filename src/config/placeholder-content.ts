@@ -589,6 +589,14 @@ const dates: Appearance[] = [
     note: "",
   },
   {
+    slug: "crouy-en-thelle-2027-11-29",
+    city: "Crouy-en-Thelle",
+    region: "60",
+    date: "2027-11-29",
+    venue: "",
+    note: "",
+  },
+  {
     slug: "wattignies-2027-12-16",
     city: "Wattignies",
     region: "59",
