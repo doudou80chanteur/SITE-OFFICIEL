@@ -453,6 +453,14 @@ const dates: Appearance[] = [
     note: "",
   },
   {
+    slug: "crouy-en-thelle-2027-04-30",
+    city: "Crouy-en-Thelle",
+    region: "60",
+    date: "2027-04-30",
+    venue: "",
+    note: "",
+  },
+  {
     slug: "vimy-2027-06-18",
     city: "Vimy",
     region: "62",
