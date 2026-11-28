@@ -242,14 +242,26 @@ export default function AppearancesPage() {
                       <span className="w-12 text-xs uppercase tracking-[0.18em] text-muted">
                         {weekday}
                       </span>
-                      <div className="flex-1">
-                        <p className="font-sans text-lg font-medium text-content">{date.city}</p>
-                        <p className="text-sm text-muted">{formatVenue({ region: date.region ?? date.city, venue: date.venue })}</p>
-                        {date.note && (
-                          <p className="mt-0.5 text-xs uppercase tracking-[0.14em] text-accent">
-                            {date.note}
-                          </p>
+                      <div className="flex min-w-0 flex-1 items-center gap-4">
+                        {date.logo && (
+                          <Image
+                            src={date.logo}
+                            alt={date.logoAlt ?? "Logo de l’événement"}
+                            width={64}
+                            height={64}
+                            className="h-14 w-14 shrink-0 object-contain"
+                            sizes="56px"
+                          />
                         )}
+                        <div className="min-w-0">
+                          <p className="font-sans text-lg font-medium text-content">{date.city}</p>
+                          <p className="text-sm text-muted">{formatVenue({ region: date.region ?? date.city, venue: date.venue })}</p>
+                          {date.note && (
+                            <p className="mt-0.5 text-xs uppercase tracking-[0.14em] text-accent">
+                              {date.note}
+                            </p>
+                          )}
+                        </div>
                       </div>
                       <span className="link-accent shrink-0">
                         Voir les détails

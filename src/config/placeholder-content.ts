@@ -7,6 +7,8 @@ export type Appearance = {
   note: string;
   poster?: string;
   posterAlt?: string;
+  logo?: string;
+  logoAlt?: string;
 };
 
 const dates: Appearance[] = [
@@ -613,12 +615,14 @@ const dates: Appearance[] = [
     note: "",
   },
   {
-    slug: "beauvais-2027-12-31",
-    city: "Beauvais",
-    region: "60",
+    slug: "poix-terron-2027-12-31",
+    city: "Poix-Terron",
+    region: "08",
     date: "2027-12-31",
     venue: "",
-    note: "",
+    note: "Soirée Réveillon de la Saint-Sylvestre",
+    logo: "/logos/festi-launois.png",
+    logoAlt: "Logo Festi’Launois",
   },
 ];
 
