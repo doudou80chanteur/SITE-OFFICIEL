@@ -399,6 +399,14 @@ const dates: Appearance[] = [
     note: "",
   },
   {
+    slug: "saint-quentin-2027-01-22",
+    city: "Saint-Quentin",
+    region: "02",
+    date: "2027-01-22",
+    venue: "",
+    note: "",
+  },
+  {
     slug: "quesnoy-sur-deule-2027-01-27",
     city: "Quesnoy-sur-Deûle",
     region: "59",
