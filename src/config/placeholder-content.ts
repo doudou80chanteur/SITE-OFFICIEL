@@ -575,6 +575,14 @@ const dates: Appearance[] = [
     note: "",
   },
   {
+    slug: "saint-quentin-2027-09-24",
+    city: "Saint-Quentin",
+    region: "02",
+    date: "2027-09-24",
+    venue: "",
+    note: "",
+  },
+  {
     slug: "fontaine-au-pire-2027-09-27",
     city: "Fontaine-au-Pire",
     region: "59",
