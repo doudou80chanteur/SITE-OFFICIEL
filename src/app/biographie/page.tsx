@@ -159,7 +159,7 @@ export default function BiographiePage() {
         <div className="max-w-3xl">
           <P>
             Des galas aux collaborations les plus diverses, en passant par la
-            promotion télévisée chez Jacky du « Club Dorothée » sur IDF.1, il
+            promotion télévisée (chez Jacky du « Club Dorothée » sur IDF.1), il
             choisit de structurer plus largement son activité d&apos;artiste-chanteur
             en se formant à l&apos;univers de l&apos;industrie musicale aux côtés
             de Tarik Hamiche, producteur-éditeur aux multiples certifications or,
@@ -172,7 +172,7 @@ export default function BiographiePage() {
             portes de la « grande maison » : la SACEM.
           </P>
           <P>
-            Mi-mars 2024, au Luxembourg, il intègre une master-class de chant et
+            Mi-mars 2024, au Luxembourg, il intègre une Master-Class de chant et
             d&apos;interprétation orchestrée par Michel Jonasz.
           </P>
           <P>
