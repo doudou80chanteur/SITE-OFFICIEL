@@ -175,14 +175,24 @@ export default function BiographiePage() {
             Mi-mars 2024, au Luxembourg, il intègre une Master-Class de chant et
             d&apos;interprétation orchestrée par Michel Jonasz.
           </P>
-          <P>
-            En juillet 2026, il réalise et met en œuvre un projet qui lui tient à
-            cœur depuis quelques années. Il devient le fondateur et président du
-            label musical « SWANN STATION RECORDS ». Ce label devient sa société
-            de production phonographique pour ses projets musicaux personnels,
-            mais également pour ceux d&apos;artistes émergents à vocation
-            professionnelle.
-          </P>
+          <div className="mt-5 grid items-center gap-5 sm:grid-cols-[minmax(0,1fr)_15rem] sm:gap-8">
+            <p className="text-[1.05rem] leading-relaxed text-muted">
+              En juillet 2026, il réalise et met en œuvre un projet qui lui tient à
+              cœur depuis quelques années. Il devient le fondateur et président du
+              label musical « SWANN STATION RECORDS ». Ce label devient sa société
+              de production phonographique pour ses projets musicaux personnels,
+              mais également pour ceux d&apos;artistes émergents à vocation
+              professionnelle.
+            </p>
+            <Image
+              src="/photos/swann-station-records.png"
+              alt="Logo de Swann Station Records"
+              width={1254}
+              height={1254}
+              sizes="240px"
+              className="h-auto w-full max-w-[15rem] justify-self-center rounded-sm"
+            />
+          </div>
           <P>
             Depuis 2021, il collabore avec les Productions Freddy Hanouna, qui
             lui apportent soutien et conseils et l&apos;accompagnent sur ses
