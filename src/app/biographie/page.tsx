@@ -176,6 +176,14 @@ export default function BiographiePage() {
             d&apos;interprétation orchestrée par Michel Jonasz.
           </P>
           <P>
+            En juillet 2026, il réalise et met en œuvre un projet qui lui tient à
+            cœur depuis quelques années. Il devient le fondateur et président du
+            label musical « SWANN STATION RECORDS ». Ce label devient sa société
+            de production phonographique pour ses projets musicaux personnels,
+            mais également pour ceux d&apos;artistes émergents à vocation
+            professionnelle.
+          </P>
+          <P>
             Depuis 2021, il collabore avec les Productions Freddy Hanouna, qui
             lui apportent soutien et conseils et l&apos;accompagnent sur ses
             tournées et galas dans les Hauts-de-France, où les dates
