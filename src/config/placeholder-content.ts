@@ -439,6 +439,14 @@ const dates: Appearance[] = [
     note: "",
   },
   {
+    slug: "savigny-le-temple-2027-03-22",
+    city: "Savigny-le-Temple",
+    region: "77",
+    date: "2027-03-22",
+    venue: "",
+    note: "",
+  },
+  {
     slug: "wattignies-2027-04-22",
     city: "Wattignies",
     region: "59",
