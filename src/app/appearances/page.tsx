@@ -130,17 +130,17 @@ export default function AppearancesPage() {
             {month.key === "2027-5" && (
               <div className="mb-12 flex justify-center md:justify-end">
                 <a
-                  href="/support/affiche-juin-2027-v2.png"
+                  href="/support/affiche-juin-2027-v3.png"
                   target="_blank"
                   rel="noreferrer"
                   className="group block w-full max-w-sm overflow-hidden rounded-2xl border border-line bg-card p-2 shadow-lg transition hover:-translate-y-1 hover:border-accent/60"
                   aria-label="Voir l'affiche de la tournée de juin 2027 en grand"
                 >
                   <Image
-                    src="/support/affiche-juin-2027-v2.png"
+                    src="/support/affiche-juin-2027-v3.png"
                     alt="Affiche de la tournée David Swann de juin 2027"
-                    width={1456}
-                    height={1092}
+                    width={1445}
+                    height={1088}
                     className="h-auto w-full rounded-xl"
                     sizes="(max-width: 768px) 100vw, 384px"
                   />
