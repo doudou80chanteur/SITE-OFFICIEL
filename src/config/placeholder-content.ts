@@ -690,9 +690,9 @@ const dates: Appearance[] = [
   },
 ];
 
-const hiddenAgendaMonths = new Set(["2026-09", "2026-10"]);
+const hiddenAgendaMonths = new Set(["2026-09", "2026-10", "2026-11"]);
 
-/** Agenda public sans les dates de septembre et octobre 2026. */
+/** Agenda public sans les mois archiv?s. */
 export const upcomingDates = dates.filter(
   ({ date }) => !hiddenAgendaMonths.has(date.slice(0, 7)),
 );

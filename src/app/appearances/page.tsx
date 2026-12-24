@@ -35,29 +35,6 @@ export default function AppearancesPage() {
       <section className="container-shell py-16">
         {months.map((month) => (
           <div id={`agenda-${month.key}`} key={month.key} className="mb-12 scroll-mt-24 last:mb-0">
-            {month.key === "2026-10" && (
-              <div className="mb-12 flex justify-center md:justify-end">
-                <a
-                  href="/support/affiche-novembre-2026.png"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="group block w-full max-w-sm overflow-hidden rounded-2xl border border-line bg-card p-2 shadow-lg transition hover:-translate-y-1 hover:border-accent/60"
-                  aria-label="Voir l'affiche de la tournée de novembre 2026 en grand"
-                >
-                  <Image
-                    src="/support/affiche-novembre-2026.png"
-                    alt="Affiche de la tournée David Swann de novembre 2026"
-                    width={1456}
-                    height={1092}
-                    className="h-auto w-full rounded-xl"
-                    sizes="(max-width: 768px) 100vw, 384px"
-                  />
-                  <p className="px-2 pb-1 pt-3 text-center text-xs uppercase tracking-[0.16em] text-muted transition-colors group-hover:text-accent">
-                    Cliquez pour agrandir l&apos;affiche
-                  </p>
-                </a>
-              </div>
-            )}
             {month.key === "2026-11" && (
               <div className="mb-12 flex justify-center md:justify-end">
                 <a
