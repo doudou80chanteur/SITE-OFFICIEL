@@ -447,6 +447,14 @@ const dates: Appearance[] = [
     note: "",
   },
   {
+    slug: "aire-sur-la-lys-2027-03-05",
+    city: "Aire-sur-la-Lys",
+    region: "62",
+    date: "2027-03-05",
+    venue: "",
+    note: "",
+  },
+  {
     slug: "savigny-le-temple-2027-03-22",
     city: "Savigny-le-Temple",
     region: "77",
